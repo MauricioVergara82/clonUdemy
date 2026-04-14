@@ -1,0 +1,29 @@
+@use '../custom' as *;
+.descuentos {
+    .texto-descuentos {
+        @include media-breakpoint-up(lg) {
+            margin-bottom: -2rem;
+        }
+        
+        transition: all 0.3s ease;
+        
+        &:hover {
+            transform: translateX(10px);
+            color: $morado;
+        }
+    }
+    .buscar {
+        border-radius: 0;
+        transition: all 0.3s ease;
+        
+        &:focus {
+            transform: scale(1.02);
+            box-shadow: 0 0 20px rgba($morado, 0.3);
+            border-color: $morado;
+        }
+        
+        &:hover {
+            border-color: $naranja;
+        }
+    }
+}
